@@ -1,0 +1,104 @@
+[
+  {
+    "id": "youth-empowerment",
+    "title": "Youth Empowerment & Skills Development",
+    "icon": "Sparkles",
+    "summary": "Building vocational competencies, digital skills, and leadership capabilities for young people in Bugema and surrounding districts.",
+    "description": "Youth in peri-urban and rural Uganda represent immense potential when coupled with practical skills and mentorship. This proposed program area focuses on bridging the school-to-work gap through high-demand technical training, digital tools literacy, vocational craftsmanship, and life skills workshops designed to nurture active civic leadership.",
+    "objectives": [
+      "Provide practical hands-on technical and digital literacy workshops for 200+ local youth annually.",
+      "Facilitate leadership bootcamps cultivating civic engagement, critical thinking, and ethics.",
+      "Connect young graduates and school leavers with apprenticeships and community mentorship networks."
+    ],
+    "beneficiaries": "Out-of-school youth, vocational trainees, university student volunteers, and emerging community youth leaders.",
+    "status": "Proposed Program Area",
+    "color": "forest",
+    "image": "https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=1200&q=80",
+    "metrics": "Target: 500+ Youth in Initial Cohorts"
+  },
+  {
+    "id": "womens-economic-empowerment",
+    "title": "Women's Economic Empowerment",
+    "icon": "HeartHandshake",
+    "summary": "Fostering financial independence, micro-enterprise training, and cooperative savings groups among rural and peri-urban women.",
+    "description": "Women are the bedrock of Ugandan households and agricultural supply chains. This proposed initiative aims to bolster rural women's economic resilience through financial literacy education, micro-business coaching, value-addition agriculture training, and facilitating grassroots community savings collectives (VSLAs).",
+    "objectives": [
+      "Deliver financial management, bookkeeping, and micro-savings training to women's self-help groups.",
+      "Equip women entrepreneurs with agribusiness value-addition techniques (food processing, preservation, packaging).",
+      "Promote peer-to-peer solidarity circles to strengthen household economic decision-making."
+    ],
+    "beneficiaries": "Rural women farmers, market stall operators, female smallholder producers, and young mothers.",
+    "status": "Proposed Program Area",
+    "color": "gold",
+    "image": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=1200&q=80",
+    "metrics": "Target: 15 Women's Cooperatives"
+  },
+  {
+    "id": "education-learning-support",
+    "title": "Education & Learning Support",
+    "icon": "GraduationCap",
+    "summary": "Supporting primary and secondary educational retention, literacy clubs, and student-to-community peer tutoring.",
+    "description": "Education is the most sustainable vehicle for breaking generational cycles of vulnerability. By pairing university student mentors with primary and secondary learners in local schools, BUCEF plans to offer after-school tutoring, reading clubs, STEM orientation, and essential learning resource provision.",
+    "objectives": [
+      "Organize volunteer-led literacy study clinics and reading clubs in community centers and partner primary schools.",
+      "Provide scholastic materials drives for learners in need to prevent dropouts.",
+      "Conduct career guidance symposia for secondary school candidates in Bugema and Luweero."
+    ],
+    "beneficiaries": "Primary and secondary pupils, community school educators, and university student peer tutors.",
+    "status": "Proposed Program Area",
+    "color": "forest",
+    "image": "https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1200&q=80",
+    "metrics": "Target: 10 Partner Schools"
+  },
+  {
+    "id": "community-health-awareness",
+    "title": "Community Health Awareness",
+    "icon": "Activity",
+    "summary": "Promoting preventive health education, maternal-child wellness, water hygiene, and community health forums.",
+    "description": "Healthy communities are productive communities. This proposed program centers on grassroots preventive health campaigns, hygiene and sanitation advocacy (WASH), maternal and neonatal health awareness, and mental wellbeing dialogues for university students and community residents alike.",
+    "objectives": [
+      "Conduct community health sensitization days focusing on water sanitation, hygiene, and disease prevention.",
+      "Raise awareness around adolescent reproductive health, nutrition, and maternal wellbeing in rural villages.",
+      "Organize blood donation drives and basic health screening outreach in coordination with local clinics."
+    ],
+    "beneficiaries": "Families, expectant mothers, community elders, and residents across local Bugema villages.",
+    "status": "Proposed Program Area",
+    "color": "gold",
+    "image": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1200&q=80",
+    "metrics": "Target: 1,000+ Community Members Reached"
+  },
+  {
+    "id": "environmental-conservation",
+    "title": "Environmental Conservation",
+    "icon": "Trees",
+    "summary": "Championing indigenous tree planting, climate-smart farming, clean energy awareness, and community waste reduction.",
+    "description": "Preserving Uganda's rich ecological heritage requires proactive grassroots stewardship. The environmental conservation program proposes community greening initiatives, indigenous tree nursery development, organic composting workshops, and sensitization on renewable energy solutions to mitigate deforestation.",
+    "objectives": [
+      "Facilitate community tree planting drives targeting 5,000 indigenous and fruit trees in Bugema watershed areas.",
+      "Train local farming households on sustainable land management and soil conservation methods.",
+      "Engage university students and schools in environmental clean-ups and plastic waste management dialogues."
+    ],
+    "beneficiaries": "Local farmers, youth conservation clubs, surrounding schools, and the wider Bugema ecosystem.",
+    "status": "Proposed Program Area",
+    "color": "forest",
+    "image": "https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=1200&q=80",
+    "metrics": "Target: 5,000 Seedlings Planted"
+  },
+  {
+    "id": "entrepreneurship-innovation",
+    "title": "Entrepreneurship & Innovation",
+    "icon": "Lightbulb",
+    "summary": "Catalyzing social enterprise solutions, technology adoption, and incubator coaching for grassroots innovators.",
+    "description": "True community empowerment flourishes when local problems are solved with homegrown innovations. This proposed program area provides ideation incubators, business modeling guidance, and seed linkage support for innovative community solutions in agriculture, renewable energy, and micro-commerce.",
+    "objectives": [
+      "Host annual Community Innovation Challenges to award and support local grassroots ideas.",
+      "Provide mentorship on business plan development, market discovery, and basic digital marketing.",
+      "Establish a peer innovation hub connecting university innovators with real-world community challenges."
+    ],
+    "beneficiaries": "Grassroots entrepreneurs, student innovators, tech-enthusiasts, and small community enterprises.",
+    "status": "Proposed Program Area",
+    "color": "gold",
+    "image": "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&w=1200&q=80",
+    "metrics": "Target: 20 Micro-Enterprises Incubated"
+  }
+]

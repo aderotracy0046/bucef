@@ -1,0 +1,69 @@
+{
+  "founder": {
+    "name": "Adero Tracy",
+    "role": "Founder",
+    "organization": "Bugema University Community Empowerment Foundation",
+    "identification": "25/EDS/BU/R/0046",
+    "location": "Bugema, Uganda",
+    "image": "./images/founder-portrait.jpg",
+    "imageNote": "Reserved for official portrait (public/images/founder-portrait.jpg)",
+    "status": "Confirmed Founder",
+    "bio": "Adero Tracy is the visionary founder behind the Bugema University Community Empowerment Foundation (BUCEF), an initiative established to foster sustainable community transformation, youth empowerment, and educational opportunity in Bugema and neighboring regions.",
+    "quote": "Sustainable community empowerment begins when we listen to local voices, nurture latent skills, and build collaborative bridges between educational passion and grassroots community needs.",
+    "links": {
+      "email": "adero.tracy@bucef.org"
+    }
+  },
+  "leadership": [
+    {
+      "id": "coord-programs",
+      "name": "Programs & Field Coordinator",
+      "title": "Director of Programs",
+      "department": "Community Engagement & Operations",
+      "status": "Demonstration Profile",
+      "note": "Position to be confirmed upon organizational board constitution.",
+      "image": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=800&q=80",
+      "focus": "Field initiatives, community liaison, and multi-program logistics."
+    },
+    {
+      "id": "coord-partnerships",
+      "name": "Partnerships & Outreach Officer",
+      "title": "Head of Institutional Relations",
+      "department": "Strategic Partnerships",
+      "status": "Demonstration Profile",
+      "note": "Demonstration role for stakeholder coordination and NGO partnerships.",
+      "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=800&q=80",
+      "focus": "University student volunteer mobilization and donor relations."
+    },
+    {
+      "id": "coord-finance",
+      "name": "Finance & Accountability Lead",
+      "title": "Treasurer & Compliance Officer",
+      "department": "Finance & Audit",
+      "status": "Demonstration Profile",
+      "note": "Demonstration role for transparent governance and reporting.",
+      "image": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=800&q=80",
+      "focus": "Financial reporting, transparent audit, and resource distribution."
+    }
+  ],
+  "volunteers": [
+    {
+      "role": "University Student Mentors",
+      "count": "25+ Registered Volunteers (Target)",
+      "description": "Bugema University undergraduates offering weekend reading clubs, STEM coaching, and youth empowerment workshops.",
+      "icon": "Users"
+    },
+    {
+      "role": "Community Advisory Council",
+      "count": "Local Village Elders & Representatives",
+      "description": "Consultative council ensuring community-led priority setting, cultural sensitivity, and local ownership.",
+      "icon": "ShieldCheck"
+    },
+    {
+      "role": "Technical & Digital Instructors",
+      "count": "Visiting Facilitators",
+      "description": "Specialized instructors leading computer software basics, tailoring, agribusiness, and solar energy skills modules.",
+      "icon": "Cpu"
+    }
+  ]
+}

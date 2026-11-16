@@ -1,0 +1,75 @@
+{
+  "notice": "All metrics represent programmatic targets and demonstration milestones for the foundation's 2025-2027 strategic roadmap. Genuine verified statistics will be published following official program rollout.",
+  "metrics": [
+    {
+      "id": "communities",
+      "target": 12,
+      "prefix": "",
+      "suffix": "+",
+      "label": "Communities Targeted",
+      "category": "Reach",
+      "description": "Villages and peri-urban wards in Bugema and Luweero slated for grassroots outreach.",
+      "type": "Target"
+    },
+    {
+      "id": "people",
+      "target": 2500,
+      "prefix": "",
+      "suffix": "+",
+      "label": "Beneficiaries Projected",
+      "category": "Impact",
+      "description": "Youth, women farmers, and primary school learners targeted across initial cohorts.",
+      "type": "Projected"
+    },
+    {
+      "id": "programs",
+      "target": 6,
+      "prefix": "",
+      "suffix": "",
+      "label": "Core Program Pillars",
+      "category": "Pillars",
+      "description": "Comprehensive empowerment pillars spanning education, skills, women, and environment.",
+      "type": "Framework"
+    },
+    {
+      "id": "volunteers",
+      "target": 150,
+      "prefix": "",
+      "suffix": "+",
+      "label": "Volunteers Mobilized",
+      "category": "Engagement",
+      "description": "University student volunteers and community mentors engaged in peer education.",
+      "type": "Target"
+    }
+  ],
+  "milestones": [
+    {
+      "phase": "Phase 1: Inception & Alignment",
+      "timeline": "Q4 2024",
+      "title": "Foundation Establishment & Community Consultations",
+      "details": "Initiated by founder Adero Tracy; stakeholder roundtables with community leaders in Bugema.",
+      "completed": true
+    },
+    {
+      "phase": "Phase 2: Pilot Rollout",
+      "timeline": "Q1 - Q2 2025",
+      "title": "Digital Literacy & Women's Agribusiness Circles",
+      "details": "Launching initial 40-student digital skills cohort and 3 women's cooperative savings groups.",
+      "completed": false
+    },
+    {
+      "phase": "Phase 3: Environmental Greening",
+      "timeline": "Q3 - Q4 2025",
+      "title": "Tree Nursery & Watershed Protection",
+      "details": "Establishment of community agroforestry seedling distribution aiming for 5,000 trees.",
+      "completed": false
+    },
+    {
+      "phase": "Phase 4: Scaling & Evaluation",
+      "timeline": "2026",
+      "title": "Regional Expansion & Impact Verification",
+      "details": "Independent assessment of economic, educational, and ecological indicators across Luweero district.",
+      "completed": false
+    }
+  ]
+}

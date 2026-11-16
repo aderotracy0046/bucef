@@ -1,0 +1,78 @@
+{
+  "articles": [
+    {
+      "id": "launch-of-bucef-initiative",
+      "title": "Inspiring Grassroots Change: The Genesis of BUCEF in Bugema",
+      "slug": "inspiring-grassroots-change-genesis-bucef",
+      "date": "November 2024",
+      "category": "Foundation Announcement",
+      "author": "BUCEF Communications Desk",
+      "readTime": "4 min read",
+      "summary": "How a student-led vision at Bugema University evolved into a structured community development foundation model.",
+      "image": "https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=1200&q=80",
+      "content": "Founded under the visionary leadership of Adero Tracy (Student ID: 25/EDS/BU/R/0046), the Bugema University Community Empowerment Foundation (BUCEF) represents a fresh paradigm for how higher education communities interact with their host environments. Rather than existing as an isolated academic enclave, BUCEF aims to bridge academia and community life through structured programs spanning youth skills, women's economic independence, environmental conservation, and primary education enhancement. Rooted in Bugema, Uganda, the foundation's roadmap prioritizes participatory design—working directly alongside community leaders and elders to co-create sustainable solutions.",
+      "tags": ["Foundation", "Vision", "Community", "Uganda"]
+    },
+    {
+      "id": "sustainable-agriculture-dialogue",
+      "title": "Greening Bugema: The Role of Agroforestry in Rural Resilience",
+      "slug": "greening-bugema-role-agroforestry",
+      "date": "October 2024",
+      "category": "Environmental Conservation",
+      "author": "Environmental Working Group",
+      "readTime": "5 min read",
+      "summary": "Exploring how integrating indigenous trees into farming systems protects topsoil and secures household food reserves.",
+      "image": "https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=1200&q=80",
+      "content": "In recent decades, peri-urban expansion and changing weather patterns have intensified soil degradation throughout the Luweero corridor. BUCEF's proposed environmental conservation pillar advocates for agroforestry—an ancient yet cutting-edge approach combining indigenous timber trees, fruit trees, and perennial crops. By creating community-managed seedling nurseries and fostering environmental clubs in local schools, BUCEF seeks to instill an enduring culture of environmental stewardship across generations.",
+      "tags": ["Agroforestry", "Sustainability", "Climate", "Environment"]
+    },
+    {
+      "id": "women-economic-empowerment-perspectives",
+      "title": "Financial Inclusion Through Grassroots Savings Groups",
+      "slug": "financial-inclusion-grassroots-savings",
+      "date": "September 2024",
+      "category": "Economic Empowerment",
+      "author": "Livelihoods Desk",
+      "readTime": "4 min read",
+      "summary": "Examining the proven impact of Village Savings and Loan Associations (VSLAs) for rural women entrepreneurs.",
+      "image": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=1200&q=80",
+      "content": "Access to formal capital remains a steep hurdle for rural women who manage smallholdings and market stalls. The Village Savings and Loan Association model provides a self-managed, transparent mechanism for women to pool savings, access low-interest emergency loans, and invest in micro-enterprises. BUCEF's upcoming economic empowerment modules will combine financial literacy with value-addition skills to empower women as household economic pillars.",
+      "tags": ["Women", "VSLA", "Microfinance", "Livelihoods"]
+    }
+  ],
+  "upcomingEvents": [
+    {
+      "id": "event-1",
+      "title": "Bugema Community Stakeholder Consultative Forum",
+      "date": "December 14, 2024",
+      "time": "10:00 AM - 1:00 PM EAT",
+      "location": "Bugema Community Hall (Proposed)",
+      "category": "Stakeholder Dialogue",
+      "status": "Scheduled (Demonstration)",
+      "summary": "An open dialogue bringing together local village elders, youth representatives, educators, and university volunteers to review BUCEF's proposed 2025 program roadmap.",
+      "registrationOpen": true
+    },
+    {
+      "id": "event-2",
+      "title": "Youth Digital Skills Orientation Day",
+      "date": "January 18, 2025",
+      "time": "9:00 AM - 3:00 PM EAT",
+      "location": "BUCEF Learning Hub (Demonstration)",
+      "category": "Skills Workshop",
+      "status": "Planning Phase",
+      "summary": "Interactive demonstration session for secondary school leavers and local youth interested in joining the foundational digital literacy and office productivity cohort.",
+      "registrationOpen": true
+    },
+    {
+      "id": "event-3",
+      "title": "Community Tree Planting & Green Campus Drive",
+      "date": "February 22, 2025",
+      "time": "8:30 AM - 12:30 PM EAT",
+      "location": "Bugema Watershed & Community Buffer Zones",
+      "category": "Environment",
+      "status": "Planning Phase",
+      "summary": "Volunteer mobilization day to plant 1,000 indigenous and fruit tree saplings along local public pathways and school boundaries.",
+      "registrationOpen": true
+    }
+  ]
+}

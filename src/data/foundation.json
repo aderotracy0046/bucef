@@ -1,0 +1,77 @@
+{
+  "organization": {
+    "name": "Bugema University Community Empowerment Foundation",
+    "shortName": "BUCEF",
+    "tagline": "Empowering Communities. Transforming Lives. Building Sustainable Futures.",
+    "subTagline": "Bugema University Community Empowerment Foundation is committed to inspiring positive change through education, community engagement, empowerment, innovation and sustainable development.",
+    "category": "Community Development and Empowerment Foundation",
+    "location": {
+      "town": "Bugema",
+      "district": "Luweero District",
+      "country": "Uganda",
+      "region": "East Africa",
+      "campusAffiliation": "Bugema University"
+    },
+    "founder": {
+      "name": "Adero Tracy",
+      "title": "Founder, Bugema University Community Empowerment Foundation",
+      "studentId": "25/EDS/BU/R/0046",
+      "image": "./images/founder-portrait.jpg",
+      "fallbackImage": "./images/founder-placeholder.svg",
+      "message": "Welcome to the Bugema University Community Empowerment Foundation (BUCEF). Our vision was born out of a profound commitment to bridging the gap between educational opportunity and community transformation. Rooted in the vibrant setting of Bugema, Uganda, we believe that when individuals—especially youth and women—are equipped with practical skills, innovative thinking, and collaborative support, entire communities flourish sustainably. We invite scholars, community members, partners, and change-makers to join hands with us on this transformative journey."
+    },
+    "vision": "To inspire empowered, inclusive and sustainable communities where every individual has the opportunity to thrive.",
+    "mission": "To promote meaningful community transformation through education, empowerment, innovation, partnerships and sustainable development initiatives.",
+    "coreValues": [
+      {
+        "name": "Integrity",
+        "description": "Upholding the highest ethical standards, transparency, and honesty in all endeavors."
+      },
+      {
+        "name": "Empowerment",
+        "description": "Equipping youth, women, and community members with the skills, tools, and agency to shape their own futures."
+      },
+      {
+        "name": "Inclusivity",
+        "description": "Ensuring every voice is heard, respected, and given equal opportunity regardless of background."
+      },
+      {
+        "name": "Innovation",
+        "description": "Applying creative problem-solving and modern practices to address deep-rooted community challenges."
+      },
+      {
+        "name": "Accountability",
+        "description": "Taking full ownership of our commitments, resources, and responsiveness to the communities we serve."
+      },
+      {
+        "name": "Sustainability",
+        "description": "Designing interventions that endure, respect the local environment, and yield lasting intergenerational benefits."
+      },
+      {
+        "name": "Community Participation",
+        "description": "Placing local community stakeholders at the heart of decision-making, co-design, and execution."
+      }
+    ],
+    "objectives": [
+      "Bridge educational resource gaps through targeted mentorship, digital literacy, and community study circles.",
+      "Facilitate vocational skills training and entrepreneurship development for youth and women in the Bugema peri-urban and rural localities.",
+      "Promote environmental stewardship through community tree planting, agroforestry awareness, and waste management campaigns.",
+      "Foster health awareness and preventive health education across vulnerable households.",
+      "Establish sustainable multi-stakeholder partnerships between students, academic researchers, local community leaders, and development organizations."
+    ],
+    "contact": {
+      "email": "contact@bucef.org",
+      "emailNote": "Official foundation inbox (placeholder)",
+      "phone": "+256 (0) 700 000 000",
+      "phoneNote": "Uganda foundation telephone placeholder",
+      "address": "Bugema University Main Campus Vicinity, Bugema, Luweero District, Uganda",
+      "socials": {
+        "twitter": "https://twitter.com/bucef_ug",
+        "linkedin": "https://linkedin.com/company/bucef-uganda",
+        "facebook": "https://facebook.com/bucefuganda",
+        "instagram": "https://instagram.com/bucef_uganda"
+      }
+    },
+    "disclaimer": "BUCEF is an independent community empowerment foundation initiative associated with Bugema University in Uganda. Academic titles and official institutional endorsements are not assumed beyond documented affiliations."
+  }
+}

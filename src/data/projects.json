@@ -1,0 +1,138 @@
+[
+  {
+    "id": "bugema-digital-literacy-pilot",
+    "title": "Bugema Youth Digital Skills & Coding Cohort",
+    "category": "Youth & Skills",
+    "location": "Bugema Town Council, Uganda",
+    "status": "Demonstration / In Planning",
+    "phase": "Concept & Curriculum Review",
+    "year": "2025-2026",
+    "summary": "A 12-week intensive digital literacy and computer workstation bootcamp aimed at preparing local school leavers with practical administrative and web literacy skills.",
+    "description": "This demonstration project envisions creating a community-accessible computer learning circle in the Bugema area. University volunteer tutors will lead introductory modules on cloud productivity tools, internet research, professional communication, and foundational web skills to increase employability.",
+    "objectives": [
+      "Set up a dedicated 15-workstation community learning lab with refurbished laptops.",
+      "Train an inaugural cohort of 40 young school leavers with certified completion badges.",
+      "Pair graduates with local agribusinesses and educational institutions for practical internships."
+    ],
+    "image": "https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=1200&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "impactTarget": "40 Certified Trainees (Target)",
+    "tags": ["Technology", "Youth Employability", "Digital Inclusion"]
+  },
+  {
+    "id": "luweero-green-canopy-initiative",
+    "title": "Luweero Green Canopy & Agroforestry Drive",
+    "category": "Environment",
+    "location": "Kalagala & Bugema Sub-Counties, Uganda",
+    "status": "Demonstration / In Planning",
+    "phase": "Nursery Site Identification",
+    "year": "2025-2026",
+    "summary": "A sustainable community tree nursery and reforestation campaign engaging students and smallholder farmers to restore local biodiversity.",
+    "description": "Demonstration pilot addressing deforestation and soil degradation in surrounding agricultural areas. The model combines shade-tree seedling distribution (including indigenous mahogany, musizi, and high-yield avocado/mango trees) with soil conservation seminars for rural farming families.",
+    "objectives": [
+      "Establish a community nursery capable of raising 10,000 native and agroforestry saplings.",
+      "Conduct 5 hands-on workshops on agroforestry, intercropping, and organic compost preparation.",
+      "Reforest 15 hectares along vulnerable riverbank buffers and community school grounds."
+    ],
+    "image": "https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=1200&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1513836279014-a89f7a76ae86?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "impactTarget": "5,000 Seedlings Target",
+    "tags": ["Ecology", "Agroforestry", "Climate Action"]
+  },
+  {
+    "id": "women-agri-enterprise-circle",
+    "title": "Rural Women Agribusiness & Value Addition Hub",
+    "category": "Women Empowerment",
+    "location": "Bugema Trading Center, Uganda",
+    "status": "Demonstration / In Planning",
+    "phase": "Community Consultation",
+    "year": "2025-2026",
+    "summary": "Empowering women food growers through solar food drying techniques, packaging, and cooperative savings management.",
+    "description": "In rural Bugema, post-harvest fruit and vegetable loss reduces farm income by up to 35%. This proposed demonstration model introduces low-cost solar dehydrators for pineapples, bananas, and tomatoes, alongside financial bookkeeping coaching for 6 women-led agricultural self-help groups.",
+    "objectives": [
+      "Equip 60 female smallholders with hygienic food processing and solar preservation kits.",
+      "Facilitate direct market packaging and collective bargaining for processed dried goods.",
+      "Strengthen 3 Village Savings and Loan Associations (VSLA) governance systems."
+    ],
+    "image": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=1200&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1589156280159-27698a70f29e?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "impactTarget": "60 Women Farmers (Target)",
+    "tags": ["Agriculture", "Micro-Enterprise", "Food Security"]
+  },
+  {
+    "id": "bright-minds-literacy-project",
+    "title": "Bright Minds Community Reading & Peer Tutoring",
+    "category": "Education",
+    "location": "Bugema Community Schools, Uganda",
+    "status": "Demonstration / In Planning",
+    "phase": "Curriculum Alignment",
+    "year": "2025-2026",
+    "summary": "Bridging literacy and numeracy foundations for primary school pupils through student volunteer weekend tutoring clubs.",
+    "description": "This educational pilot proposes matching undergraduate student volunteers with primary pupils in classes P3 through P7 for Saturday morning reading clubs, interactive storytelling, and science discovery corners.",
+    "objectives": [
+      "Mobilize 30 university student volunteers as vetted peer mentors and reading coaches.",
+      "Distribute 500 culturally resonant African storybooks and phonics readers.",
+      "Track literacy improvements across 150 participating primary school learners."
+    ],
+    "image": "https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1200&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "impactTarget": "150 Primary Pupils (Target)",
+    "tags": ["Literacy", "Peer Mentorship", "Primary Education"]
+  },
+  {
+    "id": "safe-water-sanitation-forum",
+    "title": "Clean Water & Community Hygiene Outreach",
+    "category": "Health",
+    "location": "Luweero Rural Villages, Uganda",
+    "status": "Demonstration / In Planning",
+    "phase": "Baseline Assessment",
+    "year": "2025-2026",
+    "summary": "Promoting household water purification, protected spring maintenance, and community WASH ambassadors.",
+    "description": "A preventive healthcare demonstration project focusing on waterborne illness reduction. The framework involves training youth WASH volunteers, conducting clean water testing demonstrations, and rehabilitating communal water access points.",
+    "objectives": [
+      "Conduct water quality testing and point-of-use biosand filter demonstrations across 4 villages.",
+      "Train 20 village youth health ambassadors to educate households on handwashing and sanitation.",
+      "Partner with local health centers to monitor gastrointestinal illness trends."
+    ],
+    "image": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1200&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1584515979956-d9f6e5d09982?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "impactTarget": "400 Households (Target)",
+    "tags": ["WASH", "Public Health", "Water Access"]
+  },
+  {
+    "id": "grassroots-innovator-showcase",
+    "title": "Bugema Grassroots Innovation & Maker Lab",
+    "category": "Youth & Skills",
+    "location": "Bugema Main Hub, Uganda",
+    "status": "Demonstration / In Planning",
+    "phase": "Design Stage",
+    "year": "2025-2026",
+    "summary": "A collaborative maker space connecting student engineering talent with local artisans for low-cost agricultural machinery repair and fabrication.",
+    "description": "Demonstration initiative to design appropriate technology solutions—such as manual grain threshers, solar briquette presses, and pedal-powered water pumps—co-created by student researchers and local metal fabricators.",
+    "objectives": [
+      "Prototype 3 low-cost appropriate technology machines for local agricultural needs.",
+      "Organize an annual Bugema Community Maker Expo.",
+      "Train 25 artisanal apprentices in technical drawing and safety protocols."
+    ],
+    "image": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1581092335397-9583fe92d232?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "impactTarget": "25 Artisans & 3 Prototypes (Target)",
+    "tags": ["Appropriate Tech", "Makerspace", "Agri-Tech"]
+  }
+]
