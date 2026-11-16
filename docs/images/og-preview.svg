@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#123D32"/>
+      <stop offset="100%" style="stop-color:#197A58"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#C6A15B"/>
+      <stop offset="100%" style="stop-color:#E8C880"/>
+    </linearGradient>
+  </defs>
+  <!-- Background -->
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <!-- Decorative circles -->
+  <circle cx="1050" cy="100" r="200" fill="none" stroke="#C6A15B" stroke-width="1" opacity="0.2"/>
+  <circle cx="1050" cy="100" r="150" fill="none" stroke="#C6A15B" stroke-width="1" opacity="0.15"/>
+  <circle cx="150" cy="530" r="180" fill="none" stroke="#ffffff" stroke-width="1" opacity="0.1"/>
+  <!-- Gold accent bar -->
+  <rect x="80" y="260" width="6" height="110" fill="url(#gold)" rx="3"/>
+  <!-- BUCEF emblem circle -->
+  <circle cx="600" cy="100" r="45" fill="none" stroke="url(#gold)" stroke-width="2" opacity="0.5"/>
+  <text x="600" y="107" font-family="Georgia, serif" font-size="22" fill="#C6A15B" text-anchor="middle" font-weight="bold">BUCEF</text>
+  <!-- Main headline -->
+  <text x="100" y="310" font-family="Georgia, serif" font-size="52" fill="#ffffff" font-weight="bold">Empowering Communities.</text>
+  <text x="100" y="375" font-family="Georgia, serif" font-size="52" fill="#C6A15B" font-weight="bold">Transforming Lives.</text>
+  <!-- Sub text -->
+  <text x="100" y="430" font-family="Arial, sans-serif" font-size="22" fill="rgba(255,255,255,0.8)">Bugema University Community Empowerment Foundation</text>
+  <text x="100" y="460" font-family="Arial, sans-serif" font-size="18" fill="rgba(255,255,255,0.6)">Bugema, Uganda · Founded by Adero Tracy</text>
+  <!-- Bottom rule -->
+  <rect x="80" y="510" width="400" height="1" fill="url(#gold)" opacity="0.4"/>
+  <text x="100" y="535" font-family="Arial, sans-serif" font-size="15" fill="rgba(255,255,255,0.5)">bucef.org</text>
+</svg>

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 90" fill="none">
+  <defs>
+    <linearGradient id="forestGradFull" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#197A58" />
+      <stop offset="100%" stop-color="#123D32" />
+    </linearGradient>
+    <linearGradient id="goldGradFull" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#dfc285" />
+      <stop offset="50%" stop-color="#C6A15B" />
+      <stop offset="100%" stop-color="#a8823b" />
+    </linearGradient>
+    <filter id="glowFull" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="1.5" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <!-- Emblem Left (Centered at X=45, Y=45, R=38) -->
+  <g transform="translate(5, 5)">
+    <circle cx="40" cy="40" r="38" stroke="url(#goldGradFull)" stroke-width="1.5" stroke-dasharray="2.5 2.5" opacity="0.6"/>
+    <circle cx="40" cy="40" r="35" fill="#123D32" />
+    <circle cx="40" cy="40" r="33.5" stroke="url(#goldGradFull)" stroke-width="0.8" fill="none" opacity="0.3" />
+
+    <!-- Radiant Star / Sun -->
+    <circle cx="40" cy="25" r="4" fill="url(#goldGradFull)" filter="url(#glowFull)" />
+    <path d="M40 15 L40 18 M33 18 L35.5 21 M47 18 L44.5 21" stroke="url(#goldGradFull)" stroke-width="1.2" stroke-linecap="round" />
+
+    <!-- Left Leaf -->
+    <path d="M40 60 C24 60 14 44 18 30 C21 37 28 42 37 44 C32 37 34 29 40 25 C38 34 40 42 40 60 Z" fill="url(#forestGradFull)" />
+    <path d="M40 60 C28 58 19 46 23 35 C26 40 31 44 38 46 Z" fill="url(#goldGradFull)" opacity="0.4" />
+
+    <!-- Right Leaf -->
+    <path d="M40 60 C56 60 66 44 62 30 C59 37 52 42 43 44 C48 37 46 29 40 25 C42 34 40 42 40 60 Z" fill="url(#forestGradFull)" />
+    <path d="M40 60 C52 58 61 46 57 35 C54 40 49 44 42 46 Z" fill="url(#goldGradFull)" opacity="0.4" />
+
+    <!-- Open Book Foundation -->
+    <path d="M40 55 C33 51 26 53 21 56 C21 61 33 59 40 63 C47 59 59 61 59 56 C54 53 47 51 40 55 Z" fill="url(#goldGradFull)" />
+    <path d="M40 55 L40 63" stroke="#123D32" stroke-width="1" stroke-linecap="round" />
+    <path d="M40 39 C37.5 35 35.5 30 40 27 C44.5 30 42.5 35 40 39 Z" fill="url(#goldGradFull)" />
+  </g>
+
+  <!-- Typography Right -->
+  <text x="100" y="42" font-family="'Playfair Display', Georgia, serif" font-size="28" font-weight="700" fill="#123D32" letter-spacing="1.5">
+    BUCEF
+  </text>
+  
+  <rect x="202" y="27" width="1.5" height="20" fill="url(#goldGradFull)" />
+
+  <text x="215" y="34" font-family="'Inter', sans-serif" font-size="10" font-weight="700" fill="#C6A15B" letter-spacing="2">
+    FOUNDATION
+  </text>
+  <text x="215" y="46" font-family="'Inter', sans-serif" font-size="8.5" font-weight="500" fill="#197A58" letter-spacing="1">
+    BUGEMA, UGANDA
+  </text>
+
+  <text x="100" y="64" font-family="'Inter', sans-serif" font-size="9" font-weight="600" fill="#202824" letter-spacing="0.5">
+    BUGEMA UNIVERSITY COMMUNITY EMPOWERMENT FOUNDATION
+  </text>
+  
+  <text x="100" y="78" font-family="'Inter', sans-serif" font-size="7.5" font-weight="400" fill="#197A58" letter-spacing="0.8">
+    Empowering Communities • Transforming Lives • Building Sustainable Futures
+  </text>
+</svg>
