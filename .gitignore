@@ -31,3 +31,7 @@ pnpm-debug.log*
 # OS metadata
 .DS_Store
 Thumbs.db
+
+# Submission archive (local upload package)
+Adero Tracy.zip
+Adero_Tracy_temp/
